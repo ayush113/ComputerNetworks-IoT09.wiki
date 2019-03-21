@@ -5,10 +5,13 @@
 3. Timeout = EstimatedRTT + 4 8 DevRTT
 4. RTO = MAX(Timeout , 2 * ticks)
 
-EstimatedRTT is the predicted value of RTT.
-DevRTT is the deviation of RTT from the estimated value.
-Timeout is the prediction of upper limit of the RTT.
-ticks indicates the granularity of timers in OS.
+"EstimatedRTT" is the predicted value of RTT.<br/>
+"DevRTT" is the deviation of RTT from the estimated value.<br/>
+"Timeout" is the prediction of upper limit of the RTT.<br/>
+"ticks" indicates the granularity of timers in OS.<br/>
 
-Problem : To predict an appropriate value of RTO which does not time out prematurely leading to spurious re-transmissions. Also the RTT should not be too high as to cause long delays in communication.
+### Problem : <br/>
+To predict an appropriate value of RTO which does not time out prematurely leading<br/>
+to spurious re-transmissions. Also the RTT should not be too high as to cause long<br/>
+delays in communication.
  
