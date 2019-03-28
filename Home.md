@@ -10,6 +10,11 @@ Gauri Baraskar - 16CO209<br/>
 
 ### Weekly Progress<br/><br/>
 #### Week 1: 15th March - 22nd March
-1. Reading about Eifel Retransmission Timer **`In Progress`"
-2. Going through RFC : Eifel Detection Algorithm for TCP **`In Progress`"
+1. Reading about Eifel Retransmission Timer **`Done`**
+2. Going through RFC : Eifel Detection Algorithm for TCP **`Done`**
+
+#### Week 2: 23rd March - 29th March
+1. Finding Differences between Eifel Timer and current Implementation **`Done`**
+2. Meeting with mentor to decide specific implementation details **`Done`**
+3. Implementing Eifel Timer in cocoa **`In Progress`**
 
