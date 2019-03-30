@@ -16,5 +16,9 @@ Gauri Baraskar - 16CO209<br/>
 #### Week 2: 23rd March - 29th March
 1. Finding Differences between Eifel Timer and current Implementation **`Done`**
 2. Meeting with mentor to decide specific implementation details **`Done`**
-3. Implementing Eifel Timer in cocoa **`In Progress`**
+3. Implementing Eifel Timer in cocoa **`Done`**
 
+#### Week 3: 30th March - 5th April
+1. Setting up testing (Parameters and configuration) **`In Progress`**
+2. Collecting results and analysing them **`In Progress`**
+3. Implementing in Coap **`In Progress`**
