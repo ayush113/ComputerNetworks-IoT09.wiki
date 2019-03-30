@@ -21,4 +21,3 @@ Gauri Baraskar - 16CO209<br/>
 #### Week 3: 30th March - 5th April
 1. Setting up testing (Parameters and configuration) **`In Progress`**
 2. Collecting results and analysing them **`In Progress`**
-3. Implementing in Coap **`In Progress`**
