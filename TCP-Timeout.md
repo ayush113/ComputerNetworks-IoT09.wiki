@@ -2,7 +2,7 @@
 
 1. EstimetedRTT = 7/8 * EstimatedRTT + 1/8 * SampleRTT
 2. DevRTT = 3/4 * DevRTT + 1/4 * abs(SampleRTT - EstimatedRTT)
-3. Timeout = EstimatedRTT + 4 8 DevRTT
+3. Timeout = EstimatedRTT + 4 * DevRTT
 4. RTO = MAX(Timeout , 2 * ticks)
 
 "EstimatedRTT" is the predicted value of RTT.<br/>
