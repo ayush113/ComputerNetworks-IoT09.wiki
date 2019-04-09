@@ -21,3 +21,8 @@ Gauri Baraskar - 16CO209<br/>
 #### Week 3: 30th March - 5th April
 1. Setting up testing (Parameters and configuration) **`In Progress`**
 2. Collecting results and analysing them **`In Progress`**
+
+#### Week 4: 6th April - 13th April
+1. Implementation in CoAP **`In Progress`**
+2. Analysing results using dumbbell topology **`In Progress`**
+3. Comparison of results with other timers and congestion control algorithms **`In Progress`**
