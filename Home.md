@@ -26,3 +26,6 @@ Gauri Baraskar - 16CO209<br/>
 1. Implementation in CoAP **`In Progress`**
 2. Analysing results using dumbbell topology **`In Progress`**
 3. Comparison of results with other timers and congestion control algorithms **`In Progress`**
+#### Week 5:14th April - 21st April
+1. Emailed the authors regrading scaling of RTT values. **`DONE`**
+2. Plotting a graph for RTT values. **`In Progress`**
