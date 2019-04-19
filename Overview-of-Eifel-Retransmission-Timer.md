@@ -13,5 +13,5 @@ During the second half of each flight we can see the RTTVAR decrease rapidly. At
 The RTO minimum is necessary to protect against spurious timeouts when RTO is close to the timer granularity. In addition to the 2 ticks, it is also safe to assume that the RTO must not drop below the latest RTT sample. The the Eifel Timer re-defines the RTO minimum to be the sum of 2 ticks and the latest RTT sample.<br><br>
 <b>5. Implementing REXMT precisely</b><br>
 The Eifel Timer stores the timestamp of when each segment is sent. This helps to implement the REXMT precisely. The Eifel Timer implements the REXMT according to the following definition -<br>
-REXMT = RTO - 'Age of the oldest outstanding segment'<br><br>
+REXMT = RTO - 'Age of the oldest outstanding segment'.<br><br>
 
