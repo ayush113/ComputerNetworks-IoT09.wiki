@@ -16,7 +16,7 @@ The usage of the absolute value of DELTA in the RTTVAR calculations causes an un
 <b>2. Failure of the "Magic Numbers"</b><br>
 The calculations for the estimator gains and the variation weight were made under the assumption that only one segment per flight was timed. If the sampling rate is greater than 1, these constants fail. The variation weight becomes too low to raise the RTO, whereas the estimator gains are too high. This causes the RTO to decay into RTT too quickly. <br><br>
 <b>3. The "REXMT-Restart Bug"</b><br>
-REXMT is re-initialised with RTO on the arrival of ACK for the oldest outstanding segment. This does not account for the age of the new oldest outstanding segment. Before the first timeout occurs, REXMT is the sum of RTO and age of the oldest outstanding segment which during bulk data transfer roughly corresponds to the RTT. This makes REXMT L significantly conservative. _write more_<br><br>
+REXMT is re-initialised with RTO on the arrival of ACK for the oldest outstanding segment. This does not account for the age of the new oldest outstanding segment. <br><br>
 <b>4. Timer Granularity</b><br>
-The higher the time granularity, the more imprecise and conservative the the RTO is. The timer granularity must be an order less than RTT. The worst case RTT's commonly found in the internet are of the order of a few 100ms. Thus a timer granularity of 500ms is inadequate and makes the timer conservative. _write more_<br><br>
+The higher the time granularity, the more imprecise and conservative the the RTO is. The timer granularity must be an order less than RTT. The worst case RTT's commonly found in the internet are of the order of a few 100ms. Thus a timer granularity of 500ms is inadequate and makes the timer conservative. <br><br>
  
