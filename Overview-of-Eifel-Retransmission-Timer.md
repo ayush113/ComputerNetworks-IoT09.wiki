@@ -14,5 +14,4 @@ The RTO minimum is necessary to protect against spurious timeouts when RTO is cl
 <b>5. Implementing REXMT precisely</b><br>
 The Eifel Timer stores the timestamp of when each segment is sent. This helps to implement the REXMT precisely. The Eifel Timer implements the REXMT according to the following definition -<br>
 REXMT = RTO - 'Age of the oldest outstanding segment'<br><br>
-<b>6. Adapting to Spurious Timeouts</b><br>
-_Write more_
+
